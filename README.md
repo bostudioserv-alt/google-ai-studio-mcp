@@ -1,4 +1,6 @@
-# Google AI Studio MCP Server (`google-ai-studio-mcp`)
+﻿# Google AI Studio MCP Server (`google-ai-studio-mcp`)
+
+[![google-ai-studio-mcp MCP server](https://glama.ai/mcp/servers/bostudioserv-alt/google-ai-studio-mcp/badges/score.svg)](https://glama.ai/mcp/servers/bostudioserv-alt/google-ai-studio-mcp) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 Model Context Protocol (MCP) server connecting **Claude Code**, **Claude Desktop**, and other MCP clients to **Google AI Studio** & the **Gemini API** across 12 multimodal tools.
 

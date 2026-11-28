@@ -1,0 +1,16 @@
+﻿startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      geminiApiKey:
+        type: string
+        description: Optional Gemini API key for direct google-genai API mode
+  commandFunction: |-
+    (config) => ({
+      command: 'uvx',
+      args: ['--from', 'git+https://github.com/bostudioserv-alt/google-ai-studio-mcp', 'google-ai-studio-mcp'],
+      env: {
+        ...(config.geminiApiKey ? { GEMINI_API_KEY: config.geminiApiKey } : {})
+      }
+    })
