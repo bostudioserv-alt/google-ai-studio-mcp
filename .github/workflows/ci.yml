@@ -1,0 +1,14 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Compile and run syntax tests
+        run: |
+          python -m py_compile src/aistudio_mcp/*.py
+          python -c "import tests.test_syntax as t; t.test_python_sources_parse(); print('OK')"
